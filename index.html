@@ -3,393 +3,283 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ترمي | قوالب فلل بتصميم خليجي</title>
-<meta name="description" content="ترمي — معرض قوالب فلل بتصميم خليجي أصيل. اكتشف تشكيلتنا من التصاميم العمرانية الراقية.">
+<title>ديار الشرق | فلل فاخرة بتصميم خليجي حديث</title>
+<meta name="description" content="ديار الشرق للعقارات — فلل وفلل دوبلكس فاخرة بتصميم خليجي حديث مع تشطيبات ملكية داخلية وخارجية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Amiri:ital@0;1&display=swap" rel="stylesheet">
-<style>
-:root{
-  --sand:#f5f0e8;
-  --sand-2:#ede5d8;
-  --stone:#d9cdb8;
-  --ink:#2b2620;
-  --ink-soft:#5c554b;
-  --gold:#b0895a;
-  --gold-deep:#8f6c3f;
-  --white:#fdfbf7;
-  --wa:#1faa53;
-  --wa-deep:#178544;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Tajawal',sans-serif;
-  background:var(--sand);
-  color:var(--ink);
-  line-height:1.8;
-  overflow-x:hidden;
-}
-::selection{background:var(--gold);color:#fff}
-
-/* ---------- Header ---------- */
-header{
-  position:fixed;top:0;right:0;left:0;z-index:100;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:18px 5vw;
-  transition:all .4s ease;
-}
-header.scrolled{
-  background:rgba(253,251,247,.92);
-  backdrop-filter:blur(14px);
-  box-shadow:0 1px 0 rgba(43,38,32,.08);
-  padding:12px 5vw;
-}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.logo-mark{
-  width:44px;height:44px;border:1.5px solid var(--gold);
-  display:grid;place-items:center;font-family:'Amiri',serif;
-  font-size:22px;color:var(--gold-deep);background:var(--white);
-  transform:rotate(45deg);
-}
-.logo-mark span{transform:rotate(-45deg)}
-.logo-text{font-weight:800;font-size:22px;letter-spacing:.5px}
-.logo-text small{display:block;font-size:10px;font-weight:400;color:var(--ink-soft);letter-spacing:2.5px}
-nav a{
-  text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;
-  margin-inline-start:30px;position:relative;padding:4px 0;
-}
-nav a::after{
-  content:'';position:absolute;bottom:0;right:0;width:0;height:1.5px;
-  background:var(--gold);transition:width .3s ease;
-}
-nav a:hover::after{width:100%}
-.header-phone{
-  font-size:14px;color:var(--ink-soft);text-decoration:none;direction:ltr;
-  font-weight:500;letter-spacing:1px;
-}
-@media(max-width:820px){nav,.header-phone{display:none}}
-
-/* ---------- Hero ---------- */
-.hero{
-  min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;
-  text-align:center;overflow:hidden;
-}
-.hero-bg{
-  position:absolute;inset:0;background:url('assets/hero.png') center/cover no-repeat;
-  transform:scale(1.06);
-}
-.hero-overlay{
-  position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(20,17,13,.55) 0%,rgba(20,17,13,.35) 45%,rgba(20,17,13,.75) 100%);
-}
-.hero-content{position:relative;z-index:2;color:var(--white);padding:120px 24px 90px;max-width:820px}
-.badge{
-  display:inline-flex;align-items:center;gap:10px;
-  border:1px solid rgba(255,255,255,.35);padding:8px 22px;border-radius:50px;
-  font-size:13px;letter-spacing:1px;backdrop-filter:blur(4px);
-}
-.badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold)}
-.hero h1{
-  font-family:'Amiri',serif;font-size:clamp(58px,10vw,120px);font-weight:400;
-  margin:26px 0 8px;line-height:1.15;text-shadow:0 4px 30px rgba(0,0,0,.35);
-}
-.hero-sub{
-  font-size:clamp(16px,2.2vw,21px);font-weight:300;color:rgba(253,251,247,.9);
-  max-width:560px;margin:0 auto 34px;
-}
-.hero-phone{
-  direction:ltr;display:inline-block;font-size:clamp(18px,2.5vw,24px);
-  font-weight:500;letter-spacing:3px;color:var(--white);text-decoration:none;
-  border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:6px;
-  transition:color .3s,border-color .3s;
-}
-.hero-phone:hover{color:var(--stone);border-color:var(--stone)}
-.scroll-hint{
-  position:absolute;bottom:34px;right:50%;transform:translateX(50%);
-  z-index:2;color:rgba(255,255,255,.7);font-size:12px;letter-spacing:2px;
-  display:flex;flex-direction:column;align-items:center;gap:10px;
-}
-.scroll-hint i{
-  width:1px;height:44px;background:linear-gradient(rgba(255,255,255,.8),transparent);
-  animation:drop 2s ease-in-out infinite;
-}
-@keyframes drop{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
-/* ---------- Sections ---------- */
-section{padding:100px 5vw}
-.section-head{text-align:center;max-width:640px;margin:0 auto 64px}
-.eyebrow{
-  color:var(--gold-deep);font-size:13px;font-weight:700;letter-spacing:3px;
-  display:inline-flex;align-items:center;gap:14px;
-}
-.eyebrow::before,.eyebrow::after{content:'';width:36px;height:1px;background:var(--gold)}
-.section-head h2{font-family:'Amiri',serif;font-size:clamp(32px,4.5vw,48px);font-weight:400;margin-top:14px}
-.section-head p{color:var(--ink-soft);margin-top:14px;font-size:16px}
-
-/* ---------- Features ---------- */
-.features{background:var(--white)}
-.f-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:28px;max-width:1200px;margin:0 auto;
-}
-.f-card{
-  background:var(--sand);padding:40px 28px;text-align:center;
-  border-top:3px solid var(--gold);transition:transform .35s ease,box-shadow .35s ease;
-}
-.f-card:hover{transform:translateY(-8px);box-shadow:0 24px 50px -20px rgba(43,38,32,.25)}
-.f-num{font-family:'Amiri',serif;font-size:44px;color:var(--gold);line-height:1}
-.f-card h3{font-size:18px;margin:14px 0 8px;font-weight:700}
-.f-card p{font-size:14px;color:var(--ink-soft)}
-
-/* ---------- Gallery ---------- */
-.gallery{background:var(--sand)}
-.g-grid{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
-  gap:30px;max-width:1280px;margin:0 auto;
-}
-.g-card{
-  position:relative;background:var(--white);overflow:hidden;cursor:pointer;
-  box-shadow:0 10px 30px -18px rgba(43,38,32,.35);
-  transition:transform .4s ease,box-shadow .4s ease;
-}
-.g-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -24px rgba(43,38,32,.4)}
-.g-card figure{height:260px;overflow:hidden}
-.g-card img{
-  width:100%;height:100%;object-fit:cover;display:block;
-  transition:transform .8s cubic-bezier(.2,.8,.2,1);
-}
-.g-card:hover img{transform:scale(1.08)}
-.g-tag{
-  position:absolute;top:16px;right:16px;background:rgba(43,38,32,.75);color:var(--white);
-  font-size:12px;padding:5px 14px;letter-spacing:1px;backdrop-filter:blur(6px);
-}
-.g-body{padding:22px 24px 26px}
-.g-body h3{font-size:18px;font-weight:700}
-.g-body .g-meta{
-  display:flex;justify-content:space-between;margin-top:10px;
-  font-size:13px;color:var(--ink-soft);
-}
-.g-body .g-price{color:var(--gold-deep);font-weight:700;font-size:15px}
-
-/* lightbox */
-.lightbox{
-  position:fixed;inset:0;background:rgba(20,17,13,.92);z-index:200;
-  display:flex;align-items:center;justify-content:center;
-  opacity:0;pointer-events:none;transition:opacity .35s ease;
-}
-.lightbox.open{opacity:1;pointer-events:auto}
-.lightbox img{max-width:88vw;max-height:84vh;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.lb-close{
-  position:absolute;top:26px;left:26px;background:none;border:1px solid rgba(255,255,255,.4);
-  color:#fff;width:46px;height:46px;font-size:20px;cursor:pointer;border-radius:50%;
-}
-.lb-close:hover{background:rgba(255,255,255,.12)}
-
-/* ---------- CTA ---------- */
-.cta{
-  background:
-    linear-gradient(rgba(43,38,32,.88),rgba(43,38,32,.88)),
-    url('assets/v5.png') center/cover fixed;
-  text-align:center;color:var(--white);
-}
-.cta h2{font-family:'Amiri',serif;font-size:clamp(30px,4.5vw,46px);font-weight:400}
-.cta p{color:rgba(253,251,247,.85);max-width:520px;margin:16px auto 40px;font-weight:300}
-.btn-wa{
-  display:inline-flex;align-items:center;gap:12px;
-  background:var(--wa);color:#fff;text-decoration:none;
-  padding:17px 46px;font-size:17px;font-weight:700;border-radius:4px;
-  box-shadow:0 14px 34px -10px rgba(31,170,83,.55);
-  transition:background .3s,transform .3s;
-}
-.btn-wa:hover{background:var(--wa-deep);transform:translateY(-3px)}
-.btn-wa svg{width:22px;height:22px;fill:#fff}
-.wa-note{font-size:12.5px;color:rgba(253,251,247,.65);margin-top:18px;letter-spacing:1px;direction:ltr}
-
-/* floating WhatsApp */
-.float-wa{
-  position:fixed;bottom:26px;left:26px;z-index:150;
-  width:58px;height:58px;border-radius:50%;background:var(--wa);
-  display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(31,170,83,.6);
-  transition:transform .3s,background .3s;
-}
-.float-wa:hover{transform:scale(1.1);background:var(--wa-deep)}
-.float-wa svg{width:30px;height:30px;fill:#fff}
-
-/* ---------- Footer ---------- */
-footer{
-  background:var(--ink);color:var(--stone);padding:56px 5vw 34px;text-align:center;
-}
-footer .logo{justify-content:center;color:var(--white);margin-bottom:18px}
-footer .logo-mark{background:transparent;border-color:var(--gold);color:var(--gold)}
-footer p{font-size:13.5px;font-weight:300;color:rgba(217,205,184,.75)}
-footer .domain{
-  display:inline-block;margin-top:14px;font-size:13px;letter-spacing:3px;
-  border:1px solid rgba(217,205,184,.3);padding:7px 22px;direction:ltr;color:var(--stone);
-}
-footer .copyright{margin-top:30px;font-size:12px;color:rgba(217,205,184,.5);border-top:1px solid rgba(217,205,184,.12);padding-top:22px}
-
-/* reveal on scroll */
-.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
-.reveal.visible{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<base target="_blank">
 </head>
 <body>
 
-<header id="siteHeader">
-  <a class="logo" href="#">
-    <span class="logo-mark"><span>ت</span></span>
-    <span class="logo-text">ترمي<small>TREME.LY</small></span>
-  </a>
-  <nav>
-    <a href="#about">من نحن</a>
-    <a href="#gallery">معرض القوالب</a>
-    <a href="#contact">تواصل معنا</a>
-  </nav>
-  <a class="header-phone" href="tel:+218917021437">+218 917 021 437</a>
+<header id="header">
+  <div class="container">
+    <nav>
+      <a class="logo" href="#"><span class="logo-mark">د</span> ديار الشرق</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#villas">الفلل</a></li>
+        <li><a href="#interiors">التصميم الداخلي</a></li>
+        <li><a href="#details">المميزات</a></li>
+        <li><a href="#testimonials">آراء العملاء</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <div style="display:flex;gap:14px;align-items:center">
+        <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">احجز معاينة</button>
+        <button class="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
 </header>
 
-<!-- Hero -->
+<!-- HERO -->
 <section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <span class="badge">موقعنا الإلكتروني قيد الإطلاق</span>
-    <h1>قريباً</h1>
-    <p class="hero-sub">وجهتك الأولى لقوالب الفلل بتصميم خليجي أصيل — حيث تلتقي العمارة التراثية بأحدث معايير الفخامة العصرية.</p>
-    <a class="hero-phone" href="tel:+218917021437">+218 917 021 437</a>
-  </div>
-  <div class="scroll-hint">اكتشف المزيد<i></i></div>
-</section>
-
-<!-- Features -->
-<section class="features" id="about">
-  <div class="section-head reveal">
-    <span class="eyebrow">لماذا ترمي</span>
-    <h2>إتقانٌ يليق بطموحك</h2>
-    <p>نقدّم تشكيلة منتقاة من قوالب الفلل المصمّمة بروح خليجية، لتجد تصميمك المثالي بكل سهولة.</p>
-  </div>
-  <div class="f-grid">
-    <div class="f-card reveal">
-      <div class="f-num">01</div>
-      <h3>تصميم خليجي أصيل</h3>
-      <p>واجهات مستوحاة من العمارة التقليدية بمزيج متناغم مع اللمسات العصرية.</p>
+  <div class="hero-bg"><img src="images/hero.svg" alt="فيلا خليجية فاخرة"></div>
+  <div class="container hero-content">
+    <span class="hero-badge">✦ فلل جاهزة للتسليم الفوري</span>
+    <h1>فلل ملكية بتصميم <em>خليجي حديث</em> تعكس ذوقك الرفيع</h1>
+    <p>في ديار الشرق نبني ليس مجرد منازل، بل تحف معمارية تجمع بين الأصالة العربية وأحدث التقنيات، بمساحات شاسعة وتشطيبات تليق بالملوك.</p>
+    <div class="hero-actions">
+      <button class="cta-btn" onclick="document.getElementById('villas').scrollIntoView({behavior:'smooth'})">تصفح الفلل المتاحة</button>
+      <button class="btn-outline" onclick="document.getElementById('interiors').scrollIntoView({behavior:'smooth'})">شاهد التصاميم الداخلية</button>
     </div>
-    <div class="f-card reveal">
-      <div class="f-num">02</div>
-      <h3>قوالب جاهزة للتنفيذ</h3>
-      <p>مخططات دقيقة قابلة للتطبيق الفوري توفّر عليك وقت الدراسة والتصميم.</p>
-    </div>
-    <div class="f-card reveal">
-      <div class="f-num">03</div>
-      <h3>تشكيلة متنوعة</h3>
-      <p>من الطراز النجدي إلى المودرن الخليجي، نماذج تناسب مختلف الأذواق والمساحات.</p>
-    </div>
-    <div class="f-card reveal">
-      <div class="f-num">04</div>
-      <h3>استشارة مباشرة</h3>
-      <p>فريقنا جاهز للرد على استفساراتك عبر واتساب في أي وقت.</p>
+    <div class="hero-stats">
+      <div class="stat"><h3><span class="count" data-end="120">0</span>+</h3><p>فيلا تم تسليمها</p></div>
+      <div class="stat"><h3><span class="count" data-end="15">0</span></h3><p>سنة من الخبرة</p></div>
+      <div class="stat"><h3><span class="count" data-end="98">0</span>%</h3><p>رضا العملاء</p></div>
+      <div class="stat"><h3><span class="count" data-end="6">0</span></h3><p>مدن نخدمها</p></div>
     </div>
   </div>
 </section>
 
-<!-- Gallery -->
-<section class="gallery" id="gallery">
-  <div class="section-head reveal">
-    <span class="eyebrow">معرض القوالب</span>
-    <h2>نماذج مختارة بعناية</h2>
-    <p>اضغط على أي تصميم لعرضه بالحجم الكامل.</p>
+<!-- VILLAS -->
+<section id="villas">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">✦ مجموعتنا المميزة</div>
+      <h2>فلل للبيع بتصميم خليجي حديث</h2>
+      <p>اختر من بين تشكيلة حصرية من الفلل في أرقى أحياء المملكة، كل فيلا تحفة معمارية بمواصفات ملكية.</p>
+      <div class="gold-line"></div>
+    </div>
+    <div class="villas-grid">
+    <article class="villa-card reveal">
+      <div class="villa-img" data-lightbox data-cap="فيلا الياسمين الملكية">
+        <img src="images/villa-exterior-1.svg" alt="فيلا الياسمين الملكية">
+        <span class="badge ">جديد</span>
+      </div>
+      <div class="villa-body">
+        <h3>فيلا الياسمين الملكية</h3>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> حي النرجس، الرياض</p>
+        <div class="features"><span>6 غرف نوم</span><span>7 حمّامات</span><span>850 م²</span><span>مسبح خاص</span></div>
+        <div class="villa-foot">
+          <div class="price">4,800,000 <small>ر.س</small></div>
+          <button class="details-btn">التفاصيل الكاملة</button>
+        </div>
+      </div>
+    </article>
+    <article class="villa-card reveal">
+      <div class="villa-img" data-lightbox data-cap="قصر الغروب">
+        <img src="images/villa-exterior-2.svg" alt="قصر الغروب">
+        <span class="badge gold">مميزة</span>
+      </div>
+      <div class="villa-body">
+        <h3>قصر الغروب</h3>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> الخبر، حي الشاطئ</p>
+        <div class="features"><span>8 غرف نوم</span><span>9 حمّامات</span><span>1,200 م²</span><span>مسبح + شلال</span></div>
+        <div class="villa-foot">
+          <div class="price">7,500,000 <small>ر.س</small></div>
+          <button class="details-btn">التفاصيل الكاملة</button>
+        </div>
+      </div>
+    </article>
+    <article class="villa-card reveal">
+      <div class="villa-img" data-lightbox data-cap="فيلا الواحة الحديثة">
+        <img src="images/villa-exterior-3.svg" alt="فيلا الواحة الحديثة">
+        <span class="badge ">جديد</span>
+      </div>
+      <div class="villa-body">
+        <h3>فيلا الواحة الحديثة</h3>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> جدة، حي الروضة</p>
+        <div class="features"><span>5 غرف نوم</span><span>6 حمّامات</span><span>640 م²</span><span>حديقة خاصة</span></div>
+        <div class="villa-foot">
+          <div class="price">3,950,000 <small>ر.س</small></div>
+          <button class="details-btn">التفاصيل الكاملة</button>
+        </div>
+      </div>
+    </article>
+    <article class="villa-card reveal">
+      <div class="villa-img" data-lightbox data-cap="فيلا اللؤلؤة">
+        <img src="images/villa-exterior-2.svg" alt="فيلا اللؤلؤة">
+        <span class="badge gold">حصري</span>
+      </div>
+      <div class="villa-body">
+        <h3>فيلا اللؤلؤة</h3>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> الدمام، حي الشاطئ</p>
+        <div class="features"><span>7 غرف نوم</span><span>8 حمّامات</span><span>980 م²</span><span>جلسات خارجية</span></div>
+        <div class="villa-foot">
+          <div class="price">6,200,000 <small>ر.س</small></div>
+          <button class="details-btn">التفاصيل الكاملة</button>
+        </div>
+      </div>
+    </article>
+    <article class="villa-card reveal">
+      <div class="villa-img" data-lightbox data-cap="فيلا النخبة">
+        <img src="images/villa-exterior-1.svg" alt="فيلا النخبة">
+        <span class="badge gold">مميزة</span>
+      </div>
+      <div class="villa-body">
+        <h3>فيلا النخبة</h3>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> الرياض، حي حطين</p>
+        <div class="features"><span>6 غرف نوم</span><span>7 حمّامات</span><span>900 م²</span><span>ملحق خادمة</span></div>
+        <div class="villa-foot">
+          <div class="price">5,400,000 <small>ر.س</small></div>
+          <button class="details-btn">التفاصيل الكاملة</button>
+        </div>
+      </div>
+    </article>
+    <article class="villa-card reveal">
+      <div class="villa-img" data-lightbox data-cap="فيلا المرجان">
+        <img src="images/villa-exterior-3.svg" alt="فيلا المرجان">
+        <span class="badge ">جديد</span>
+      </div>
+      <div class="villa-body">
+        <h3>فيلا المرجان</h3>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> جدة، حي السلامة</p>
+        <div class="features"><span>5 غرف نوم</span><span>5 حمّامات</span><span>580 م²</span><span>موقف 4 سيارات</span></div>
+        <div class="villa-foot">
+          <div class="price">3,200,000 <small>ر.س</small></div>
+          <button class="details-btn">التفاصيل الكاملة</button>
+        </div>
+      </div>
+    </article></div>
   </div>
-  <div class="g-grid" id="galleryGrid"></div>
 </section>
 
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="reveal">
-    <span class="eyebrow" style="color:var(--stone)">تواصل معنا</span>
-    <h2>لديك استفسار؟ نحن في خدمتك</h2>
-    <p>يسعدنا تواصلك معنا عبر واتساب لمناقشة التصميم المناسب لمشروعك والإجابة على جميع استفساراتك.</p>
-    <a class="btn-wa" href="https://wa.me/218917021437" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.83 14.12c-.24.66-1.4 1.27-1.93 1.31-.52.05-1.01.24-3.39-.7-2.86-1.13-4.7-4.03-4.84-4.22-.14-.19-1.16-1.55-1.16-2.96s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 2 .87 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.26 1.63 2.04 1.12 1 2.07 1.31 2.36 1.45.29.15.46.13.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.68.79 1.97.93.29.15.48.23.55.35.07.13.07.73-.17 1.39z"/></svg>
-      تواصل عبر واتساب
-    </a>
-    <div class="wa-note">تواصل مباشر</div>
+<!-- INTERIORS -->
+<section id="interiors" class="interiors">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">✦ لمحة من التفاصيل</div>
+      <h2>تفاصيل فاخرة من الداخل والخارج</h2>
+      <p>اضغط على أي صورة لمشاهدتها بحجم أكبر — من المجلس العربي الأصيل إلى المسابح الاستوائية.</p>
+      <div class="gold-line"></div>
+    </div>
+    <div class="gallery">
+  <div class="g-item reveal" data-lightbox data-cap="المجلس العربي الأصيل — جلسات أرضية فاخرة بنقوش تراثية">
+    <img src="images/interior-majlis.svg" alt="المجلس العربي الأصيل"><div class="g-cap">المجلس العربي الأصيل<small>جلسات أرضية فاخرة بنقوش تراثية</small></div>
+  </div>
+  <div class="g-item reveal" data-lightbox data-cap="صالة المعيشة — تصميم عصري بإطلالة واسعة">
+    <img src="images/interior-living.svg" alt="صالة المعيشة"><div class="g-cap">صالة المعيشة<small>تصميم عصري بإطلالة واسعة</small></div>
+  </div>
+  <div class="g-item reveal" data-lightbox data-cap="غرفة النوم الرئيسية — أناقة وهدوء بألوان دافئة">
+    <img src="images/interior-bedroom.svg" alt="غرفة النوم الرئيسية"><div class="g-cap">غرفة النوم الرئيسية<small>أناقة وهدوء بألوان دافئة</small></div>
+  </div>
+  <div class="g-item reveal" data-lightbox data-cap="المطبخ والسفرة — رخام فاخر وأجهزة عالمية">
+    <img src="images/interior-kitchen.svg" alt="المطبخ والسفرة"><div class="g-cap">المطبخ والسفرة<small>رخام فاخر وأجهزة عالمية</small></div>
+  </div>
+  <div class="g-item reveal" data-lightbox data-cap="الواجهة الخارجية — إضاءة مسائية ساحرة">
+    <img src="images/villa-exterior-2.svg" alt="الواجهة الخارجية"><div class="g-cap">الواجهة الخارجية<small>إضاءة مسائية ساحرة</small></div>
+  </div>
+  <div class="g-item reveal" data-lightbox data-cap="المسبح الخاص — تصميم استوائي بمحيط هادئ">
+    <img src="images/villa-exterior-1.svg" alt="المسبح الخاص"><div class="g-cap">المسبح الخاص<small>تصميم استوائي بمحيط هادئ</small></div>
+  </div></div>
   </div>
 </section>
 
-<!-- Floating WhatsApp -->
-<a class="float-wa" href="https://wa.me/218917021437" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
-  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.83 14.12c-.24.66-1.4 1.27-1.93 1.31-.52.05-1.01.24-3.39-.7-2.86-1.13-4.7-4.03-4.84-4.22-.14-.19-1.16-1.55-1.16-2.96s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 2 .87 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.26 1.63 2.04 1.12 1 2.07 1.31 2.36 1.45.29.15.46.13.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.68.79 1.97.93.29.15.48.23.55.35.07.13.07.73-.17 1.39z"/></svg>
-</a>
+<!-- DETAILS -->
+<section id="details" class="details">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">✦ لماذا ديار الشرق؟</div>
+      <h2>مواصفات تليق بعائلات تبحث عن الأفضل</h2>
+      <p>كل فيلا نسلمها تخضع لأكثر من 200 نقطة فحص جودة قبل التسليم.</p>
+      <div class="gold-line"></div>
+    </div>
+    <div class="d-grid">
+  <div class="d-card reveal"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9l4-6zm2.5 2L7 8h3l1.5-3H8.5zM13 8h3l-1.5-3H13l1 3z"/></svg></div><h3>تشطيبات فاخرة</h3><p>رخام إيطالي، أرضيات باركيه، ونجارة خشبية بجودة عالمية.</p></div>
+  <div class="d-card reveal"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/></svg></div><h3>أمن وحراسة 24/7</h3><p>بوابات ذكية، كاميرات مراقبة، وطوارئ على مدار الساعة.</p></div>
+  <div class="d-card reveal"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M2 16c2 0 2-1.5 4-1.5S8 16 10 16s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5V20c-2 0-2-1.5-4-1.5s-2 1.5-4 1.5-2-1.5-4-1.5-2 1.5-4 1.5zM7 3c1.5 1 2.5 3 2.5 5h-2C7.5 6.5 6.8 5 6 4.2L7 3zm5 0c1.5 1 2.5 3 2.5 5h-2C12.5 6.5 11.8 5 11 4.2L12 3z"/></svg></div><h3>مسابح ونوافير</h3><p>مسابح خاصة مدفأة وشلالات صخرية بتصميم استوائي.</p></div>
+  <div class="d-card reveal"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M14 2a8 8 0 0 0-7.7 10H2v4h2v3h3v-3h2.3A8 8 0 1 0 14 2zm2 11a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg></div><h3>تسليم فوري</h3><p>فلل جاهزة ومفروشة بالكامل مع ضمانات هيكلية 10 سنوات.</p></div></div>
+  </div>
+</section>
 
-<!-- Lightbox -->
-<div class="lightbox" id="lightbox">
-  <button class="lb-close" id="lbClose" aria-label="إغلاق">✕</button>
-  <img id="lbImg" src="" alt="تصميم فيلا خليجية">
-</div>
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">✦ شهادات موثوقة</div>
+      <h2>ماذا قال عملاؤنا؟</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="t-grid">
+  <div class="t-card reveal"><div class="stars">★★★★★</div><p>«تعاملت مع كثير من الشركات، لكن الاحترافية والشفافية هنا كانت استثنائية. الفيلا أجمل من الصور بكثير.»</p>
+    <div class="t-user"><div class="avatar">خ</div><div><h4>خالد العتيبي</h4><span>الرياض</span></div></div>
+  </div>
+  <div class="t-card reveal"><div class="stars">★★★★★</div><p>«من أول مكالمة حتى استلام المفتاح، كل شيء كان منظماً. المجلس العربي في الفيلا تحفة فنية.»</p>
+    <div class="t-user"><div class="avatar">س</div><div><h4>سارة المنصوري</h4><span>جدة</span></div></div>
+  </div>
+  <div class="t-card reveal"><div class="stars">★★★★★</div><p>«خدمة ما بعد البيع ممتازة، وانتهوا من كل ملاحظاتي خلال أسبوع واحد. أنصح بهم بشدة.»</p>
+    <div class="t-user"><div class="avatar">م</div><div><h4>محمد الشمري</h4><span>الدمام</span></div></div>
+  </div></div>
+  </div>
+</section>
 
+<!-- CONTACT -->
+<section id="contact" style="background:#fbf7ee">
+  <div class="container contact-wrap">
+    <div class="contact-info reveal">
+      <div class="sec-tag">✦ نحن في خدمتك</div>
+      <h2>احجز معاينة خاصة لفيلتك القادمة</h2>
+      <p>فريقنا المتخصص سيتواصل معك خلال ساعات لترتيب جولة معاينة خاصة، مع استشارة عقارية مجانية.</p>
+      <div class="c-line"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .6 3.6 1 1 0 0 1-.25 1l-2.25 2.2z"/></svg></div><div><strong>الهاتف</strong><br>+966 55 123 4567</div></div>
+      <div class="c-line"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.7.9-.5 1.2.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.6.4 0 .1 0 .8-.1 1.3z"/></svg></div><div><strong>واتساب</strong><br>+966 55 123 4567</div></div>
+      <div class="c-line"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M2 5h20a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm10 7.7L3.7 7h16.6L12 12.7z"/></svg></div><div><strong>البريد الإلكتروني</strong><br>info@diyar-alsharq.sa</div></div>
+      <div class="c-line"><div class="d-icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div><strong>المكتب الرئيسي</strong><br>طريق الملك فهد، الرياض، المملكة العربية السعودية</div></div>
+    </div>
+    <form id="contactForm" class="reveal">
+      <div class="f-row">
+        <div class="f-group"><label>الاسم الكامل</label><input type="text" placeholder="مثال: عبدالله السالم" required></div>
+        <div class="f-group"><label>رقم الجوال</label><input type="tel" placeholder="05xxxxxxxx" required></div>
+      </div>
+      <div class="f-row">
+        <div class="f-group"><label>المدينة</label>
+          <select><option>الرياض</option><option>جدة</option><option>الدمام</option><option>الخبر</option><option>أخرى</option></select>
+        </div>
+        <div class="f-group"><label>الميزانية</label>
+          <select><option>3 - 4 مليون ر.س</option><option>4 - 6 مليون ر.س</option><option>6 - 8 مليون ر.س</option><option>أكثر من 8 مليون</option></select>
+        </div>
+      </div>
+      <div class="f-group"><label>رسالتك</label><textarea rows="4" placeholder="أخبرنا عن الفيلا التي تحلم بها..."></textarea></div>
+      <button class="cta-btn" type="submit">إرسال الطلب</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
 <footer>
-  <a class="logo" href="#">
-    <span class="logo-mark"><span>ت</span></span>
-    <span class="logo-text">ترمي<small>TREME.LY</small></span>
-  </a>
-  <p>قوالب فلل بتصميم خليجي — حيث تُبنى الفخامة على أصالة المكان.</p>
-  <span class="domain">WWW.TREME.LY</span>
-  <div class="copyright">© <span id="year"></span> ترمي — جميع الحقوق محفوظة</div>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <a class="logo" href="#" style="margin-bottom:16px"><span class="logo-mark">د</span> ديار الشرق</a>
+        <p style="margin-top:14px;max-width:300px">شركة سعودية متخصصة في تطوير وبناء الفلل الفاخرة بتصميم خليجي حديث منذ أكثر من 15 عاماً.</p>
+        <div class="socials">
+          <a href="#" aria-label="تويتر"><svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.6-2.3.7a4 4 0 0 0 1.8-2.2c-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.8A11.7 11.7 0 0 1 3.4 4.8a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.9 2.9A8.3 8.3 0 0 1 2 18.4a11.7 11.7 0 0 0 6.3 1.8c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a><a href="#" aria-label="انستغرام"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.1 1.1 0 1.8.2 2.5.5.7.2 1.2.6 1.8 1.1.5.6.9 1.1 1.1 1.8.3.7.5 1.4.5 2.5.1 1 .1 1.4.1 4.1s0 3-.1 4.1c0 1.1-.2 1.8-.5 2.5a5 5 0 0 1-2.9 2.9c-.7.3-1.4.5-2.5.5-1 .1-1.4.1-4.1.1s-3 0-4.1-.1c-1.1 0-1.8-.2-2.5-.5a5 5 0 0 1-2.9-2.9c-.3-.7-.5-1.4-.5-2.5C2 15 2 14.7 2 12s0-3 .1-4.1c0-1.1.2-1.8.5-2.5.2-.7.6-1.2 1.1-1.8.6-.5 1.1-.9 1.8-1.1.7-.3 1.4-.5 2.5-.5C9 2 9.3 2 12 2zm0 4.9a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.7a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="#" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg></a><a href="#" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.7.9-.5 1.2.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.6.4 0 .1 0 .8-.1 1.3z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>روابط سريعة</h4><ul><li><a href="#villas">الفلل المتاحة</a></li><li><a href="#interiors">التصاميم الداخلية</a></li><li><a href="#details">المميزات</a></li><li><a href="#contact">تواصل معنا</a></li></ul></div>
+      <div><h4>خدماتنا</h4><ul><li>بيع الفلل</li><li>إدارة الأملاك</li><li>التمويل العقاري</li><li>الاستشارات الهندسية</li></ul></div>
+      <div><h4>تواصل معنا</h4><ul><li>+966 55 123 4567</li><li>info@diyar-alsharq.sa</li><li>طريق الملك فهد، الرياض</li></ul></div>
+    </div>
+    <div class="f-bottom">© 2026 ديار الشرق للعقارات — جميع الحقوق محفوظة</div>
+  </div>
 </footer>
 
-<script>
-const templates = [
-  {img:'assets/v1.png', tag:'مودرن خليجي', name:'قصر الياسمين', meta:'٣ أدوار · ٧ غرف نوم', price:'حسب الطلب'},
-  {img:'assets/v2.png', tag:'كلاسيكي ملكي', name:'فيلا الرخام', meta:'دوران · ٦ غرف نوم', price:'حسب الطلب'},
-  {img:'assets/v3.png', tag:'أندلسي هادئ', name:'دار الزيتون', meta:'دور ونصف · ٤ غرف نوم', price:'حسب الطلب'},
-  {img:'assets/v4.png', tag:'ساحلي', name:'شاطئ المرجان', meta:'٣ أدوار · مطل على البحر', price:'حسب الطلب'},
-  {img:'assets/v5.png', tag:'تراثي نجدي', name:'قصر الربع الخالي', meta:'دوران · مجلس تراثي', price:'حسب الطلب'},
-  {img:'assets/v6.png', tag:'عصري عربي', name:'فيلا الريف', meta:'دور ونصف · ٥ غرف نوم', price:'حسب الطلب'},
-  {img:'assets/v7.png', tag:'مينيمال خليجي', name:'بيت النخيل', meta:'دور ونصف · ٣ غرف نوم', price:'حسب الطلب'},
-  {img:'assets/v8.png', tag:'تراثي ملكي', name:'ديوان الضيافة', meta:'دوران · ملحق خارجي', price:'حسب الطلب'},
-];
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="إغلاق">×</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+</div>
 
-const grid = document.getElementById('galleryGrid');
-templates.forEach((t,i)=>{
-  const card = document.createElement('article');
-  card.className = 'g-card reveal';
-  card.style.transitionDelay = (i%3)*0.1+'s';
-  card.innerHTML = `
-    <figure><img src="${t.img}" alt="${t.name}" loading="lazy"></figure>
-    <span class="g-tag">${t.tag}</span>
-    <div class="g-body">
-      <h3>${t.name}</h3>
-      <div class="g-meta"><span>${t.meta}</span><span class="g-price">${t.price}</span></div>
-    </div>`;
-  card.addEventListener('click', ()=>{
-    document.getElementById('lbImg').src = t.img;
-    document.getElementById('lightbox').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  });
-  grid.appendChild(card);
-});
-
-const lb = document.getElementById('lightbox');
-document.getElementById('lbClose').addEventListener('click', closeLb);
-lb.addEventListener('click', e => { if(e.target === lb) closeLb(); });
-document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLb(); });
-function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; }
-
-// header + reveal
-const header = document.getElementById('siteHeader');
-const io = new IntersectionObserver(entries=>{
-  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target);} });
-},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-window.addEventListener('scroll', ()=>{
-  header.classList.toggle('scrolled', window.scrollY > 40);
-},{passive:true});
-document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+<script src="script.js"></script>
 </body>
 </html>
